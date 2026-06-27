@@ -12,7 +12,8 @@
 #include "models/Aircraft.h"
 #include "models/TrackedAircraft.h"
 
-constexpr int SCREEN_SIZE = 240;
+// for the bigger screen size
+constexpr int SCREEN_SIZE = 720;
 constexpr int SCREEN_SIZE_DIV_2 = (SCREEN_SIZE / 2);
 
 LGFX tft;
